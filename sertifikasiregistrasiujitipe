@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>Sistem Sertifikasi Registrasi Uji Tipe | Kementerian Perhubungan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Poppins', sans-serif;
+margin:0;
+}
+
+.top-header{
+background:#00bcd4;
+padding:18px 30px;
+}
+
+.logo-area{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.logo{
+width:70px;
+background:white;
+}
+
+.title-main{
+color:white;
+font-size:26px;
+font-weight:bold;
+}
+
+.title-sub{
+color:white;
+font-size:16px;
+}
+
+.top-line{
+height:6px;
+background:#1bb3b3;
+}
+
+.srut-header{
+text-align:center;
+padding:40px 0 20px 0;
+}
+
+.srut-header h1{
+font-size:42px;
+font-weight:bold;
+color:#222;
+margin:0;
+letter-spacing:2px;
+}
+
+.divider{
+width:90px;
+height:2px;
+background:#ddd;
+margin:20px auto;
+position:relative;
+}
+
+.divider span{
+position:absolute;
+left:50%;
+transform:translateX(-50%);
+top:-2px;
+width:60px;
+height:4px;
+background:#2ecc71;
+}
+
+.section-line{
+height:1px;
+background:#e0e0e0;
+margin:30px 0;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:0 70px;
+}
+
+.section-title{
+color:#3a6ea5;
+font-size:26px;
+font-weight:bold;
+margin-top:40px;
+}
+
+.table2{
+width:100%;
+border-collapse:collapse;
+margin-top:10px;
+}
+
+.table2 td{
+width:50%;
+background:#efefef;
+padding:16px;
+border:1px solid #ddd;
+vertical-align:top;
+}
+
+.label{
+font-size:13px;
+color:#2c8aa0;
+font-weight:bold;
+margin-bottom:6px;
+}
+
+.value{
+color:#2e8b57;
+font-size:15px;
+}
+
+.lampiran-btn{
+display:inline-block;
+background:#28a745;
+color:white;
+padding:10px 18px;
+border-radius:4px;
+font-size:14px;
+font-weight:600;
+text-decoration:none;
+cursor:pointer;
+}
+
+.lampiran-btn:hover{
+background:#218838;
+}
+
+.gallery{
+display:flex;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.item{
+flex:1;
+min-width:260px;
+text-align:center;
+}
+
+.item img{
+width:100%;
+border-radius:3px;
+}
+
+.caption{
+margin-top:10px;
+color:#2c8aa0;
+}
+
+.home-container{
+text-align:center;
+margin:40px 0;
+}
+
+.home-btn{
+display:inline-block;
+background:#1aa7b8;
+color:white;
+padding:14px 28px;
+font-size:20px;
+border-radius:8px;
+text-decoration:none;
+}
+
+.home-btn:hover{
+background:#1596a5;
+}
+
+.footer{
+background:#1aa7b8;
+margin-top:100px;
+padding:40px 20px;
+color:white;
+}
+
+.footer-container{
+max-width:1000px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+
+.footer-box{
+width:45%;
+}
+
+.footer-box h3{
+margin-bottom:10px;
+font-size:20px;
+}
+
+.footer-box p{
+font-size:14px;
+line-height:1.6;
+}
+
+/* POPUP */
+
+.popup-bg{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.5);
+z-index:9999;
+}
+
+.popup-box{
+background:white;
+width:85%;
+max-width:900px;
+margin:60px auto;
+border-radius:6px;
+overflow:hidden;
+}
+
+.popup-header{
+background:#f5f5f5;
+padding:12px 15px;
+font-weight:bold;
+display:flex;
+justify-content:space-between;
+}
+
+.popup-box iframe{
+width:100%;
+height:650px;
+border:none;
+}
+
+.close-btn{
+cursor:pointer;
+font-size:18px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="top-header">
+
+<div class="logo-area">
+
+<img src="logo.png" class="logo">
+
+<div>
+<div class="title-main">SISTEM INFORMASI</div>
+<div class="title-sub">SERTIFIKASI REGISTRASI UJI TIPE</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="top-line"></div>
+
+<div class="srut-header">
+<h1>DATA SRUT</h1>
+<div class="divider"><span></span></div>
+</div>
+
+<div class="section-line"></div>
+
+<div class="container">
+
+<div class="section-title">DATA KENDARAAN :</div>
+
+<table class="table2">
+
+<tr>
+<td>
+<div class="label">NO. SRUT</div>
+<div class="value">589911/VIII/SRUT-598/DJPD-SPD/02/2026</div>
+</td>
+
+<td>
+<div class="label">LAMPIRAN</div>
+<a class="lampiran-btn" onclick="bukaLampiran()">LIHAT LAMPIRAN KENDARAAN</a>
+</td>
+</tr>
+
+</table>
+
+<div class="section-title">3. BENTUK FISIK KENDARAAN :</div>
+
+<div class="gallery">
+
+<div class="item">
+<img src="depan.jpg">
+<div class="caption">TAMPAK DEPAN</div>
+</div>
+
+<div class="item">
+<img src="samping.jpg">
+<div class="caption">TAMPAK SAMPING</div>
+</div>
+
+<div class="item">
+<img src="belakang.jpg">
+<div class="caption">TAMPAK BELAKANG</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="home-container">
+<a href="index.html" class="home-btn">🏠 Home</a>
+</div>
+
+<div class="footer">
+
+<div class="footer-container">
+
+<div class="footer-box">
+<h3>ALAMAT</h3>
+<p>Jl. Contoh Alamat No.123<br>Jakarta<br>Indonesia</p>
+</div>
+
+<div class="footer-box">
+<h3>TENTANG KAMI</h3>
+<p>Sistem Informasi Sertifikasi Registrasi Uji Tipe digunakan untuk menampilkan data kendaraan.</p>
+</div>
+
+</div>
+
+</div>
+
+<div id="popupLampiran" class="popup-bg">
+
+<div class="popup-box">
+
+<div class="popup-header">
+LAMPIRAN DOKUMEN KENDARAAN
+<span onclick="tutupLampiran()" class="close-btn">✕</span>
+</div>
+
+<iframe src="lampiran.pdf"></iframe>
+
+</div>
+
+</div>
+
+<script>
+
+function bukaLampiran(){
+document.getElementById("popupLampiran").style.display="block";
+}
+
+function tutupLampiran(){
+document.getElementById("popupLampiran").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
